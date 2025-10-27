@@ -108,9 +108,9 @@ nbh-store-react/
 
 ## � Routes
 
-| Route | Component | Description |
-|-------|-----------|-------------|
-| `/` | Home | Homepage with products |
+| Route          | Component      | Description             |
+| -------------- | -------------- | ----------------------- |
+| `/`            | Home           | Homepage with products  |
 | `/product/:id` | ProductDetails | Individual product page |
 
 ### Available Product Routes:
