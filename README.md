@@ -1,143 +1,191 @@
-# NBH Store React Conversion
+# NBH Store - React E-commerce Application
 
-This project is a pixel-perfect conversion of the NBH Store website from HTML to React, maintaining identical visuals and behavior.
+A modern, pixel-perfect React conversion of the NBH Store e-commerce website, featuring a complete product catalog with interactive product details pages.
 
-## Setup Instructions
+## 🌟 Features
 
-### 1. Install Dependencies
+- **Homepage** with video slider and category banners
+- **Product Listings** with 6 featured products
+- **Product Details Page** with:
+  - Product image with zoom functionality
+  - Dynamic quantity selector
+  - Add to Cart & Buy Now buttons
+  - WhatsApp direct contact
+  - Tab navigation (Description, Reviews)
+  - Star ratings and review system
+  - Social media share buttons
+  - Related products section
+- **Responsive Design** for all screen sizes
+- **React Router** for seamless navigation
+- **Complete CSS Styling** matching original WoodMart theme
+
+## 🚀 Quick Start
+
+### Prerequisites
+
+- Node.js v22.21.0 or higher
+- npm 10.9.4 or higher
+
+### Installation
 
 ```bash
+# Clone the repository
+git clone https://github.com/9jaDevo/nbh-store-react.git
+
+# Navigate to project directory
 cd nbh-store-react
+
+# Install dependencies
 npm install
+
+# Start development server
+npm start
 ```
 
-### 2. Copy Assets from Original Site
+The application will open at [http://localhost:3000](http://localhost:3000)
 
-You need to copy the following directories from the original `nbh.store` folder to the React `public` folder:
-
-#### Required Directories:
-```bash
-# Copy from original site to public folder
-cp -r ../nbh.store/core ./public/
-cp -r ../nbh.store/lib ./public/
-cp -r ../nbh.store/storage ./public/
-cp -r ../nbh.store/revslider ./public/
-```
-
-Or on Windows PowerShell:
-```powershell
-Copy-Item -Path "..\nbh.store\core" -Destination ".\public\" -Recurse
-Copy-Item -Path "..\nbh.store\lib" -Destination ".\public\" -Recurse
-Copy-Item -Path "..\nbh.store\storage" -Destination ".\public\" -Recurse
-Copy-Item -Path "..\nbh.store\revslider" -Destination ".\public\" -Recurse
-```
-
-### 3. Project Structure
+## 📁 Project Structure
 
 ```
 nbh-store-react/
 ├── public/
-│   ├── core/           # Theme and module files (from original)
-│   ├── lib/            # JavaScript libraries (from original)
-│   ├── storage/        # Images and media (from original)
-│   ├── revslider/      # Slider assets (from original)
-│   └── index.html      # Main HTML template with all CSS/JS links
+│   ├── core/                    # WoodMart theme files
+│   │   ├── modules/            # Core modules (Elementor, Revolution Slider)
+│   │   └── views/              # CSS stylesheets and JS scripts
+│   ├── lib/                    # JavaScript libraries (jQuery, etc.)
+│   ├── storage/                # Product images and media assets
+│   ├── revslider/              # Revolution slider assets
+│   └── index.html              # Main HTML with CSS imports
 ├── src/
 │   ├── components/
-│   │   ├── Header.js   # Header component (exact HTML structure)
-│   │   └── Footer.js   # Footer component
+│   │   ├── Header.js           # Site header with navigation
+│   │   ├── Footer.js           # Site footer
+│   │   └── Footer.css          # Footer styles
 │   ├── pages/
-│   │   └── Home.js     # Landing page component
-│   ├── App.js          # Main app with routing
-│   ├── App.css         # App styles
-│   ├── index.js        # React entry point
-│   └── index.css       # Global styles
-├── package.json
-└── README.md
+│   │   ├── Home.js             # Homepage component
+│   │   ├── Home.css            # Homepage styles
+│   │   ├── ProductDetails.js   # Product details page
+│   │   └── ProductDetails.css  # Product details styles
+│   ├── App.js                  # Main app with routing
+│   ├── App.css                 # Global app styles
+│   └── index.js                # React entry point
 ```
 
-### 4. Run the Development Server
+## 🛠️ Tech Stack
 
+- **React** 18.2.0 - UI library
+- **React Router DOM** 6.20.0 - Client-side routing
+- **CSS3** - Styling (WoodMart theme)
+- **JavaScript (ES6+)** - Core functionality
+
+## 🎯 Key Components
+
+### Header
+- Logo and branding
+- Navigation menu
+- Search functionality
+- Shopping cart icon
+- Mobile responsive menu
+
+### Product Card
+- Product image
+- Product title and price
+- Clickable links to product details
+- Hover effects
+
+### Product Details Page
+- **Breadcrumb Navigation** - Previous/Next/Back to shop
+- **Product Gallery** - Main image with zoom
+- **Product Info** - Title, price (₦80,000.00), category
+- **Quantity Controls** - +/- buttons
+- **Action Buttons** - Add to Cart, Buy Now
+- **WhatsApp Integration** - Direct contact button
+- **Tabs** - Description and Reviews
+- **Social Sharing** - Facebook, Twitter, Pinterest, LinkedIn, WhatsApp, Telegram
+- **Rating System** - 5-star display with breakdown
+- **Review Form** - Submit customer reviews
+- **Related Products** - Suggested items
+
+## � Routes
+
+| Route | Component | Description |
+|-------|-----------|-------------|
+| `/` | Home | Homepage with products |
+| `/product/:id` | ProductDetails | Individual product page |
+
+### Available Product Routes:
+- `/product/white-countertop-basin`
+- `/product/flush-door-steel`
+- `/product/golden-bend-basin`
+- `/product/tubular-latch`
+- `/product/porcelain-floor`
+- `/product/customised-bathroom`
+
+## 🎨 CSS Architecture
+
+CSS files are loaded externally via `<link>` tags in `public/index.html` to avoid webpack image resolution issues. Key CSS files include:
+
+- **Main Theme**: `maind0cc.css`
+- **Revolution Slider**: `sr7d0cc.css`
+- **Banners**: `el-banner.mind0cc.css`
+- **Elementor**: `post-7d0cc.css`, `post-29036d0cc.css`
+- **Design**: `designd0cc.css`
+- **Custom Frontend**: `custom-frontend.mind0cc.css`
+
+## 📱 Responsive Breakpoints
+
+- **Desktop**: 1024px and above
+- **Tablet**: 768px - 1023px
+- **Mobile**: 576px - 767px
+- **Small Mobile**: Below 576px
+
+## 🚀 Build & Deploy
+
+### Development
 ```bash
 npm start
 ```
 
-The application will open at `http://localhost:3000`
-
-### 5. Build for Production
-
+### Production Build
 ```bash
 npm run build
 ```
 
-## Conversion Notes
-
-### ✅ What's Been Maintained:
-
-1. **Exact CSS Classes** - All original class names preserved
-2. **HTML Structure** - Identical DOM structure
-3. **IDs and Data Attributes** - All kept exactly as-is
-4. **Inline Styles** - Converted to React style objects but values unchanged
-5. **All Assets** - Images, fonts, CSS, JavaScript files used as-is
-
-### 🔄 Conversions Made:
-
-1. `class` → `className`
-2. `for` → `htmlFor`
-3. `onclick` → `onClick` (event handlers)
-4. `style="color: red"` → `style={{color: 'red'}}`
-5. Self-closing tags: `<img>` → `<img />`
-
-### 📁 Pages Converted:
-
-- ✅ Landing Page (index.html → Home.js)
-
-### 🚀 To Convert Additional Pages:
-
-1. Read the HTML file from the original site
-2. Create a new component in `src/pages/`
-3. Copy the HTML body content
-4. Convert HTML attributes to JSX (class → className, etc.)
-5. Add the route to App.js
-6. Keep all CSS classes and IDs identical
-
-### Example Page Conversion:
-
-```javascript
-// src/pages/About.js
-import React from 'react';
-import Header from '../components/Header';
-import Footer from '../components/Footer';
-
-function About() {
-  return (
-    <div className="page-template about-page">
-      <Header />
-      <main>
-        {/* Paste converted HTML content here */}
-      </main>
-      <Footer />
-    </div>
-  );
-}
-
-export default About;
+### Deploy to GitHub Pages
+```bash
+npm run deploy
 ```
 
-Then add to App.js:
-```javascript
-import About from './pages/About';
-// ...
-<Route path="/about" element={<About />} />
-```
+## 🤝 Contributing
 
-## Important Notes
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-- **DO NOT** modify CSS classes or IDs
-- **DO NOT** change HTML structure
-- **DO NOT** remove data attributes
-- **KEEP** all inline styles
-- **PRESERVE** all aria labels and accessibility attributes
+## 📝 License
+
+This project is licensed under the MIT License.
+
+## 👨‍💻 Author
+
+**9jaDevo**
+- GitHub: [@9jaDevo](https://github.com/9jaDevo)
+
+## 🙏 Acknowledgments
+
+- Original design based on WoodMart theme
+- Product images and assets from NBH Store
+- Icons from Font Awesome and custom SVG
+
+## 📧 Contact
+
+For inquiries about NBH Store products, visit [nbh.store](https://nbh.store)
+
+---
+
+**Note**: This is a React conversion of the NBH Store e-commerce website, created for demonstration and educational purposes.
 - **MAINTAIN** exact pixel dimensions
 
 ## Dependencies
