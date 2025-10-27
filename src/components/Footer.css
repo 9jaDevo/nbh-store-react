@@ -1,0 +1,120 @@
+/* Footer Styles */
+.footer-container {
+    background: #1a1a1a;
+    color: #fff;
+    padding: 60px 0 0;
+}
+
+.footer-main {
+    margin-bottom: 40px;
+}
+
+.footer-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+}
+
+@media (max-width: 992px) {
+    .footer-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .footer-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.footer-column {
+    padding: 0;
+}
+
+.footer-about .footer-logo h2 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #fff;
+    margin: 0 0 20px;
+    letter-spacing: 2px;
+}
+
+.footer-text p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #bbb;
+    margin: 0;
+}
+
+.footer-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    margin: 0 0 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.footer-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-menu li {
+    margin-bottom: 12px;
+}
+
+.footer-menu li a {
+    color: #bbb;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.footer-menu li a:hover {
+    color: #e63946;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+    border-top: 1px solid #333;
+    padding: 30px 0;
+}
+
+.footer-bottom-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+@media (max-width: 768px) {
+    .footer-bottom-content {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
+
+.footer-copyright p {
+    font-size: 13px;
+    color: #999;
+    margin: 0;
+}
+
+.footer-payment-methods {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.footer-payment-methods img {
+    height: 30px;
+    width: auto;
+    opacity: 0.7;
+    transition: opacity 0.3s ease;
+}
+
+.footer-payment-methods img:hover {
+    opacity: 1;
+}

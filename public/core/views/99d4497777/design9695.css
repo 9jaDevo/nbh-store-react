@@ -1,0 +1,14 @@
+/**
+ * Theme Name:     Woodmart Child
+ * Author:         XTemos
+ * Template:       woodmart
+ * Text Domain:	   woodmart-child
+ * Description:    ThemeForest Premium Theme
+ * Theme URI:      https://profiles.wordpress.org/maocular/
+ * Author URI:     https://michaelakinwumi.com/
+ */
+
+/* child-theme style.css */
+.iti { width: 100%; }
+#wc_checkout_form .wc-intl-phone,
+#billing_phone.wc-intl-phone { width: 100%; }
